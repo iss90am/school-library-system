@@ -1,0 +1,64 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+    margin:0;
+}
+
+.login-container{
+    width:350px;
+    margin:80px auto;
+    background:#F5F5DC;
+    padding:20px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.login-container h1,
+.login-container h2{
+    text-align:center;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    box-sizing:border-box;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#007bff;
+    color:white;
+    border:none;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    opacity:0.8;
+    transform:scale(1.02);
+}
+
+.dashboard{
+    display:flex;
+    flex-wrap:wrap;
+    gap:15px;
+}
+
+.card{
+    background:#F5F5DC;
+    padding:20px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    min-width:200px;
+}
+
+.card:hover{
+    transform:scale(1.03);
+    transition:0.3s;
+}
+
+a{
+    text-decoration:none;
+}
